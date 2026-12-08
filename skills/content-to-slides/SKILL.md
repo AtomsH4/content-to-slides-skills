@@ -9,8 +9,8 @@ Turn supplied content into a presentation whose visual form explains the actual 
 
 ## Workflow
 
-1. Identify the audience, key question, content relationships, source facts, and requested output. Ask only for information that cannot be inferred and affects the result.
-2. Read [visual-selection.md](references/visual-selection.md). Choose one primary expression per message or slide. Explain the choice briefly when it helps the user review it. Split unrelated relationships across slides.
+1. Normalize the supplied material before drawing. Identify the audience, key question, requested output, and source facts with their units, dates, and attribution. Separate facts from assumptions, flag contradictory values, and ask only for missing information that affects the result. Do not invent data to complete a chart.
+2. Read [visual-selection.md](references/visual-selection.md). Form a deck-level narrative, then write a one-sentence takeaway and choose one primary expression for each slide. Before making graphics, show a concise table mapping **source facts and data → narrative → each slide's takeaway → proposed visual**. Mark unsupported claims for clarification or omit them. Split unrelated relationships across slides; continue to production unless the user asks to review the plan first.
 3. Read [template-catalog.md](references/template-catalog.md) only when a PowerPoint template or style reference is needed. Prefer a bundled editable template that fits the audience. A linked external template can guide visual design; acquire it from its owner when use is needed, respecting its terms.
 4. Make the requested PPT or HTML with the available presentation or coding tools. In PPT, use native text, shapes, tables, and charts when editability matters. In HTML, use semantic markup and appropriate chart/diagram rendering. A bitmap illustration may support the slide but should not replace editable evidence.
 5. Render the result and inspect representative slides or responsive viewports. Correct overflow, label errors, weak contrast, and mismatches between values and graphics. Report any material editability or font limits.
