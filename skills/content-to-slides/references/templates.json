@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-07",
+  "templates": [
+    {
+      "id": "project-report-corporate",
+      "file": "assets/templates/project-report-corporate.pptx",
+      "source_url": "https://github.com/fanquanpp/slide-forge/blob/main/templates/05-project-report-project-report-retrospective/05__corporate.pptx",
+      "license": "MIT",
+      "license_url": "https://github.com/fanquanpp/slide-forge/blob/main/LICENSE",
+      "use": "project report or retrospective",
+      "slides": 19,
+      "sha256": "f346d72355ec0fcd0a8fb79f6971e2a8df5b96a9c1e8b5076f9befa5b152ed7a"
+    },
+    {
+      "id": "data-dashboard-takram",
+      "file": "assets/templates/data-dashboard-takram.pptx",
+      "source_url": "https://github.com/fanquanpp/slide-forge/blob/main/templates/09-dashboard-data-dashboard/09__takram.pptx",
+      "license": "MIT",
+      "license_url": "https://github.com/fanquanpp/slide-forge/blob/main/LICENSE",
+      "use": "KPI dashboard or metrics review",
+      "slides": 19,
+      "sha256": "d37161998eb4cb6e96bf8b16e0e625de75eb3b3547779b58cec22b07d3dbb1ef"
+    },
+    {
+      "id": "product-launch-minimal",
+      "file": "assets/templates/product-launch-minimal.pptx",
+      "source_url": "https://github.com/fanquanpp/slide-forge/blob/main/templates/11-product-launch-product-launch/11__build.pptx",
+      "license": "MIT",
+      "license_url": "https://github.com/fanquanpp/slide-forge/blob/main/LICENSE",
+      "use": "product launch or introduction",
+      "slides": 19,
+      "sha256": "e68400fc109c27f7f5412c3876a912f2cdf8e5f2f7e5cee7f9e8278cc7b0d8a2"
+    },
+    {
+      "id": "market-analysis-grid",
+      "file": "assets/templates/market-analysis-grid.pptx",
+      "source_url": "https://github.com/fanquanpp/slide-forge/blob/main/templates/20-market-analysis-market-analysis/20__brockmann.pptx",
+      "license": "MIT",
+      "license_url": "https://github.com/fanquanpp/slide-forge/blob/main/LICENSE",
+      "use": "market and competitor analysis",
+      "slides": 19,
+      "sha256": "c8028fa5397a8dcea7e2f3fa8fe683c288c2228898d3f0e79fb350fc99a31c06"
+    },
+    {
+      "id": "user-research-nordic",
+      "file": "assets/templates/user-research-nordic.pptx",
+      "source_url": "https://github.com/fanquanpp/slide-forge/blob/main/templates/19-user-research-user-research/19__nordic.pptx",
+      "license": "MIT",
+      "license_url": "https://github.com/fanquanpp/slide-forge/blob/main/LICENSE",
+      "use": "user research findings",
+      "slides": 19,
+      "sha256": "2003a155804f3a2cacedbe39086eedca5d6054c21fa21891def5e95e4c65d08e"
+    },
+    {
+      "id": "velis-cc0",
+      "file": "assets/templates/velis-cc0.potx",
+      "source_url": "https://github.com/lrkrol/powerpoint/blob/master/lrk-slides-velis.potx",
+      "license": "CC0-1.0",
+      "license_url": "https://github.com/lrkrol/powerpoint#velis",
+      "use": "PowerPoint slide master for custom decks",
+      "layouts": 32,
+      "sha256": "54f58da18846a40976c2b2aa13950343d4b24d112b5a0b64f1f8efbe251dcbcd"
+    }
+  ]
+}

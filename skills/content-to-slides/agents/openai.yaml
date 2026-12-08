@@ -1,0 +1,4 @@
+interface:
+  display_name: Content to Slides
+  short_description: Pick the right visual form and make PPT or HTML
+  default_prompt: Select a visual expression for my content, then make an editable presentation.
