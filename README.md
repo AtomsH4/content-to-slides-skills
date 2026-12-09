@@ -50,3 +50,7 @@ npx skills add AtomsH4/content-to-slides-skills --skill content-to-slides
 每次新增模板都需记录来源页面、原始文件链接、许可、适用内容、可编辑性、页数和 SHA-256；提交前运行 `python3 scripts/validate_catalog.py`。欢迎通过 issue 或 PR 提交候选模板、具体使用场景和渲染问题。优先补充能覆盖现有目录缺口的版式，避免仅增加不同颜色的重复模板。
 
 维护准则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 场景实测
+
+[2026-12-09 多场景实测](evaluations/2026-12-09/)提供 5 组零散材料、分支流程、访谈、月度数据和误导性选图输入，以及可打开的 PPTX/HTML 样稿。实测发现的因果表述、流程出口、窄屏可读性和中文字体渲染问题已记录在结果报告中。
